@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ryhan\\source\\repos\\taskFrontend1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A92CC5E7-0727-4962-B8D8-D9B2383B1A9E}|taskFrontend1\\taskFrontend1.csproj|c:\\users\\ryhan\\source\\repos\\taskfrontend1\\taskfrontend1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A92CC5E7-0727-4962-B8D8-D9B2383B1A9E}|taskFrontend1\\taskFrontend1.csproj|solutionrelative:taskfrontend1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92CC5E7-0727-4962-B8D8-D9B2383B1A9E}|taskFrontend1\\taskFrontend1.csproj|c:\\users\\ryhan\\source\\repos\\taskfrontend1\\taskfrontend1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A92CC5E7-0727-4962-B8D8-D9B2383B1A9E}|taskFrontend1\\taskFrontend1.csproj|solutionrelative:taskfrontend1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92CC5E7-0727-4962-B8D8-D9B2383B1A9E}|taskFrontend1\\taskFrontend1.csproj|c:\\users\\ryhan\\source\\repos\\taskfrontend1\\taskfrontend1\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A92CC5E7-0727-4962-B8D8-D9B2383B1A9E}|taskFrontend1\\taskFrontend1.csproj|solutionrelative:taskfrontend1\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Ryhan\\source\\repos\\taskFrontend1\\taskFrontend1\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "taskFrontend1\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Ryhan\\source\\repos\\taskFrontend1\\taskFrontend1\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "taskFrontend1\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-16T04:22:29.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Ryhan\\source\\repos\\taskFrontend1\\taskFrontend1\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "taskFrontend1\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Ryhan\\source\\repos\\taskFrontend1\\taskFrontend1\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "taskFrontend1\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-16T04:19:19.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ryhan\\source\\repos\\taskFrontend1\\taskFrontend1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "taskFrontend1\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ryhan\\source\\repos\\taskFrontend1\\taskFrontend1\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "taskFrontend1\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T08:32:25.422Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -31,3 +31,4 @@ C:\Users\Ryhan\source\repos\taskFrontend1\taskFrontend1\obj\Debug\net8.0\refint\
 C:\Users\Ryhan\source\repos\taskFrontend1\taskFrontend1\obj\Debug\net8.0\taskFrontend1.pdb
 C:\Users\Ryhan\source\repos\taskFrontend1\taskFrontend1\obj\Debug\net8.0\taskFrontend1.genruntimeconfig.cache
 C:\Users\Ryhan\source\repos\taskFrontend1\taskFrontend1\obj\Debug\net8.0\ref\taskFrontend1.dll
+C:\Users\Ryhan\source\repos\taskFrontend1\taskFrontend1\obj\Debug\net8.0\taskFrontend1.sourcelink.json
